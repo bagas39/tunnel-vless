@@ -1,0 +1,8 @@
+.env
+.env.local
+host/.env
+client/client-local.json
+bin/
+*.exe
+*.test
+*.out
